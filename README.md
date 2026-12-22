@@ -1,10 +1,9 @@
 hi hi !! 
 
-you can call me collin !! 
+you can call me collin !! hethey achillean boyfaliure who bagged the huzz somehow 3 years ago, ok?
+also i love yasugap guys hi hi hi i love yasugap also i love norisuke higashikata and enrico pucci and um and tonio trussardi and ok i forgot
 
 SEND ME GIMMICKS &look at my stamp collection NOWWW  —> https://jjotakak.straw.page
 i spent hours on. my stamps ok
 
-<img src="https://file.garden/ajWTbAblXyS7sNBQ/Untitled2_20261213012002.png">
-
-ok thats for giving a gaf
+<img src="https://file.garden/ajWTbAblXyS7sNBQ/Untitled10_20261222235014.psd">
