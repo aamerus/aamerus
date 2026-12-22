@@ -6,5 +6,5 @@ also i love yasugap guys hi hi hi i love yasugap also i love norisuke higashikat
 SEND ME GIMMICKS &look at my stamp collection NOWWW  —> https://jjotakak.straw.page
 i spent hours on. my stamps ok
 
-<img src="https://file.garden/ajWTbAblXyS7sNBQ/Untitled10_20261222235014.psd">
+<img src="https://file.garden/ajWTbAblXyS7sNBQ/Untitled10_20261222235250.png">
 
