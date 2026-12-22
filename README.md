@@ -7,3 +7,4 @@ SEND ME GIMMICKS &look at my stamp collection NOWWW  —> https://jjotakak.straw
 i spent hours on. my stamps ok
 
 <img src="https://file.garden/ajWTbAblXyS7sNBQ/Untitled10_20261222235014.psd">
+
